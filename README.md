@@ -470,25 +470,21 @@ Shows successful provisioning of the Nginx Docker image and container.
 
 Shows the running `terraform-nginx` container and its port mapping.
 
-![Docker Container](screenshots/05-docker-container-running.png)
 
 ### 6. Nginx Web Server Verification
 
 Shows the successful Nginx welcome page response.
 
-![Nginx Verification](screenshots/06-nginx-browser.png)
 
 ### 7. Terraform State Inspection
 
 Shows Terraform-managed resources and container details.
 
-![Terraform State](screenshots/07-terraform-state.png)
 
 ### 8. Terraform Destroy
 
 Shows successful destruction of the infrastructure.
 
-![Terraform Destroy](screenshots/08-terraform-destroy.png)
 
 ## 11. Important Terraform Commands
 
